@@ -1,0 +1,96 @@
+{
+  "devices": [
+    {
+      "id": "short",
+      "width": 375,
+      "height": 667,
+      "safe": [0, 20, 375, 647],
+      "blocked": [
+        [278, 26, 86, 32]
+      ]
+    },
+    {
+      "id": "long",
+      "width": 390,
+      "height": 844,
+      "safe": [0, 47, 390, 763],
+      "blocked": [
+        [290, 52, 86, 32]
+      ]
+    }
+  ],
+  "scenes": {
+    "dual": [
+      "undo",
+      "pause"
+    ]
+  },
+  "samples": [
+    {
+      "device": "short",
+      "scene": "dual",
+      "controls": [
+        {
+          "id": "undo",
+          "box": [16, 600, 72, 42],
+          "hit": [12, 598, 80, 46]
+        },
+        {
+          "id": "pause",
+          "box": [16, 65, 42, 42],
+          "hit": [14, 63, 46, 46]
+        }
+      ],
+      "taps": [
+        {
+          "want": "undo",
+          "at": [42, 621],
+          "got": "undo"
+        },
+        {
+          "want": "pause",
+          "at": [36, 86],
+          "got": "pause"
+        },
+        {
+          "want": null,
+          "at": [92, 605],
+          "got": null
+        }
+      ]
+    },
+    {
+      "device": "long",
+      "scene": "dual",
+      "controls": [
+        {
+          "id": "undo",
+          "box": [16, 750, 72, 42],
+          "hit": [12, 748, 80, 46]
+        },
+        {
+          "id": "pause",
+          "box": [16, 65, 42, 42],
+          "hit": [14, 63, 46, 46]
+        }
+      ],
+      "taps": [
+        {
+          "want": "undo",
+          "at": [42, 771],
+          "got": "undo"
+        },
+        {
+          "want": "pause",
+          "at": [36, 86],
+          "got": "pause"
+        },
+        {
+          "want": null,
+          "at": [92, 755],
+          "got": null
+        }
+      ]
+    }
+  ]
+}

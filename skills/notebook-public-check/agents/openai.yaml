@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notebook 公开前检查"
+  short_description: "定位研究笔记本中残留的逐行样本、输出、附件和本机路径，复核公开边界"
+  default_prompt: "使用 $notebook-public-check 检查待发布的 ipynb，列出应复核的单元序号，不复述原始数据。"

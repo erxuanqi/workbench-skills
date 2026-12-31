@@ -1,0 +1,4 @@
+interface:
+  display_name: "问卷计分边界测试"
+  short_description: "自动生成合成答卷并核对正反向计分、中间带边界与漏答处理"
+  default_prompt: "用 $questionnaire-score-check 给这份问卷生成边界样例，对比网页和小程序计分结果并定位首个偏差。"

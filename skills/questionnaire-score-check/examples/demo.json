@@ -1,0 +1,25 @@
+{
+  "min": 1,
+  "max": 5,
+  "dimensions": {
+    "pace": {
+      "direct": [
+        "p1"
+      ],
+      "reverse": [
+        "p2"
+      ],
+      "middle": [5, 7]
+    },
+    "focus": {
+      "direct": [
+        "f1",
+        "f2"
+      ],
+      "reverse": [
+        "f3"
+      ],
+      "middle": [9, 9]
+    }
+  }
+}

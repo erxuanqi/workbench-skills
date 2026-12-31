@@ -1,0 +1,87 @@
+{
+  "fps": 24,
+  "duration_seconds": 6,
+  "total_frames": 144,
+  "shots": [
+    {
+      "id": "wide",
+      "start": 0,
+      "frames": 48,
+      "assets": [
+        "ridge"
+      ]
+    },
+    {
+      "id": "close",
+      "start": 48,
+      "frames": 24,
+      "assets": [
+        "leaf"
+      ]
+    },
+    {
+      "id": "return",
+      "start": 72,
+      "frames": 72,
+      "assets": [
+        "ridge"
+      ]
+    }
+  ],
+  "titles": [
+    [
+      "天色渐亮",
+      0,
+      36
+    ],
+    [
+      "林间小记",
+      114,
+      144
+    ]
+  ],
+  "subtitles": [
+    [
+      "风从山谷里来。",
+      24,
+      66
+    ],
+    [
+      "枝叶轻轻晃动。",
+      66,
+      110
+    ]
+  ],
+  "shared_assets": [
+    "wind"
+  ],
+  "assets": [
+    {
+      "id": "ridge",
+      "title": "远山示意图",
+      "author": "虚构绘图组",
+      "source": "模拟源稿 A",
+      "license": "示例自制",
+      "evidence": "虚构创作记录 A",
+      "changes": "镜头回切时改变裁切范围"
+    },
+    {
+      "id": "leaf",
+      "title": "叶片线稿",
+      "author": "虚构插画室",
+      "source": "https://example.invalid/leaf",
+      "license": "示例授权说明",
+      "evidence": "虚构记录 B",
+      "changes": "调整颜色"
+    },
+    {
+      "id": "wind",
+      "title": "风声",
+      "author": "虚构录音组",
+      "source": "模拟声轨 C",
+      "license": "示例自制",
+      "evidence": "虚构创作记录 C",
+      "changes": "淡入淡出"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "评论痛点核算"
+  short_description: "从去标识的评分和多标签记录比较高低分差异，检查重复、漏标及样本偏差"
+  default_prompt: "使用 $review-ux-audit 检查评论标注，按高低评分比较痛点并提出一次验证实验。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "任务与旧存档回归"
+  short_description: "核对新旧存档回放中的任务顺序、奖励、跨局污染与帧耗时"
+  default_prompt: "用 $quest-save-regression 核对老版本存档迁移、重复交付、退出重进与另开新局的回放。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小游戏触控回归"
+  short_description: "按屏幕与游戏场景核对安全区、胶囊遮挡、点击热区及实际响应"
+  default_prompt: "用 $wechat-touch-regression 检查小屏和长屏上的双任务界面，复现按钮误触并列出漏测项。"

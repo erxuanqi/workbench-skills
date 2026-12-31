@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品试用复盘"
+  short_description: "用匿名汇总还原试用漏斗，区分流失、未触达和证据不足，给出复测方案"
+  default_prompt: "使用 $pilot-funnel-review 复盘这次邀请、到场、开始和独立完成的人数，给出一个可验证的改动。"

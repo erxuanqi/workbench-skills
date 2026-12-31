@@ -1,0 +1,114 @@
+{
+  "plan": {
+    "upgrade": {
+      "budgetMs": 100,
+      "steps": [
+        {
+          "id": "load-v1",
+          "expect": {
+            "version": 2,
+            "coins": 10,
+            "bridge": false
+          }
+        },
+        {
+          "id": "deliver",
+          "expect": {
+            "bridge": true
+          },
+          "delta": {
+            "coins": 5
+          }
+        },
+        {
+          "id": "double-tap",
+          "delta": {
+            "coins": 0
+          }
+        },
+        {
+          "id": "reload",
+          "expect": {
+            "bridge": true,
+            "version": 2
+          },
+          "delta": {
+            "coins": 0
+          }
+        },
+        {
+          "id": "new-slot",
+          "expect": {
+            "bridge": false,
+            "coins": 0
+          }
+        },
+        {
+          "id": "old-slot",
+          "expect": {
+            "bridge": true,
+            "coins": 15
+          }
+        }
+      ]
+    }
+  },
+  "runs": {
+    "upgrade": [
+      {
+        "id": "load-v1",
+        "state": {
+          "version": 2,
+          "coins": 10,
+          "bridge": false
+        },
+        "maxFrameMs": 17
+      },
+      {
+        "id": "deliver",
+        "state": {
+          "version": 2,
+          "coins": 15,
+          "bridge": true
+        },
+        "maxFrameMs": 18
+      },
+      {
+        "id": "double-tap",
+        "state": {
+          "version": 2,
+          "coins": 15,
+          "bridge": true
+        },
+        "maxFrameMs": 19
+      },
+      {
+        "id": "reload",
+        "state": {
+          "version": 2,
+          "coins": 15,
+          "bridge": true
+        },
+        "maxFrameMs": 20
+      },
+      {
+        "id": "new-slot",
+        "state": {
+          "version": 2,
+          "coins": 0,
+          "bridge": false
+        },
+        "maxFrameMs": 21
+      },
+      {
+        "id": "old-slot",
+        "state": {
+          "version": 2,
+          "coins": 15,
+          "bridge": true
+        },
+        "maxFrameMs": 22
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "reviews": [
+    {
+      "id": 1,
+      "rating": 1,
+      "labels": [
+        "订阅",
+        "登录"
+      ]
+    },
+    {
+      "id": 2,
+      "rating": 2,
+      "labels": [
+        "订阅",
+        "订阅"
+      ]
+    },
+    {
+      "id": 3,
+      "rating": 2,
+      "labels": []
+    },
+    {
+      "id": 4,
+      "rating": 3,
+      "labels": [
+        "登录"
+      ]
+    },
+    {
+      "id": 5,
+      "rating": 5,
+      "labels": [
+        "登录"
+      ]
+    },
+    {
+      "id": 6,
+      "rating": 4,
+      "labels": []
+    }
+  ]
+}

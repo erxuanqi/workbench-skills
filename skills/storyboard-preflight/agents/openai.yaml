@@ -1,0 +1,4 @@
+interface:
+  display_name: "短片分镜预检"
+  short_description: "核对片长、镜头衔接、字幕区间与素材署名记录，列出待补信息"
+  default_prompt: "用 $storyboard-preflight 在渲染前检查我的分镜、字幕和署名清单，标注需要调整的帧和待核验的来源。"
